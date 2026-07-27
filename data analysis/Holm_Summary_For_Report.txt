@@ -1,0 +1,27 @@
+
+Failure Force (N)
+-----------------
+dis QI vs Blo DD remained significant after Holm correction (adjusted p = 0.005).
+dis DD vs dis QI did not remain significant after Holm correction (adjusted p = 0.057).
+dis DD vs Blo DD did not remain significant after Holm correction (adjusted p = 0.234).
+dis QI vs Blo QI did not remain significant after Holm correction (adjusted p = 0.365).
+Blo DD vs Blo QI did not remain significant after Holm correction (adjusted p = 0.365).
+dis DD vs Blo QI did not remain significant after Holm correction (adjusted p = 0.758).
+
+Max Stress (MPa)
+----------------
+dis QI vs Blo DD remained significant after Holm correction (adjusted p = 0.005).
+dis DD vs dis QI did not remain significant after Holm correction (adjusted p = 0.057).
+dis DD vs Blo DD did not remain significant after Holm correction (adjusted p = 0.234).
+dis QI vs Blo QI did not remain significant after Holm correction (adjusted p = 0.365).
+Blo DD vs Blo QI did not remain significant after Holm correction (adjusted p = 0.365).
+dis DD vs Blo QI did not remain significant after Holm correction (adjusted p = 0.758).
+
+Failure Strain (%)
+------------------
+dis DD vs Blo DD remained significant after Holm correction (adjusted p = 0.023).
+dis QI vs Blo DD did not remain significant after Holm correction (adjusted p = 0.054).
+Blo DD vs Blo QI did not remain significant after Holm correction (adjusted p = 0.250).
+dis DD vs dis QI did not remain significant after Holm correction (adjusted p = 0.614).
+dis DD vs Blo QI did not remain significant after Holm correction (adjusted p = 0.614).
+dis QI vs Blo QI did not remain significant after Holm correction (adjusted p = 0.614).

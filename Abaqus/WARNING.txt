@@ -1,0 +1,48 @@
+** WARNING:
+** No material properties for the transverse shear stiffnesses are specified in eLamX.
+** Therefore, the inplane-shear stiffness is multiplied by a factor of 5/6 to obtain the transverse shear stiffnesses.
+** The resulting values should not be used in FE-analyses
+
+*MATERIAL, NAME=mat1
+*ELASTIC, TYPE=LAMINA
+141000.0, 9340.0, 0.35, 4500.0, 3750.0, 3750.0
+*FAIL STRESS
+1500.0, 1000.0, 180.0, 240.0, 150.0
+*EXPANSION,TYPE=ORTHO
+1.0E-6, 3.5E-5
+*DENSITY
+1.7E-9
+
+*SHELL GENERAL SECTION, ELSET=SET1, COMPOSITE
+0.125, , mat1, 67.5
+0.125, , mat1, 22.5
+0.125, , mat1, -22.5
+0.125, , mat1, -67.5
+0.125, , mat1, 67.5
+0.125, , mat1, 22.5
+0.125, , mat1, -22.5
+0.125, , mat1, -67.5
+0.125, , mat1, 67.5
+0.125, , mat1, 22.5
+0.125, , mat1, -22.5
+0.125, , mat1, -67.5
+0.125, , mat1, 67.5
+0.125, , mat1, 22.5
+0.125, , mat1, -22.5
+0.125, , mat1, -67.5
+0.125, , mat1, -67.5
+0.125, , mat1, -22.5
+0.125, , mat1, 22.5
+0.125, , mat1, 67.5
+0.125, , mat1, -67.5
+0.125, , mat1, -22.5
+0.125, , mat1, 22.5
+0.125, , mat1, 67.5
+0.125, , mat1, -67.5
+0.125, , mat1, -22.5
+0.125, , mat1, 22.5
+0.125, , mat1, 67.5
+0.125, , mat1, -67.5
+0.125, , mat1, -22.5
+0.125, , mat1, 22.5
+0.125, , mat1, 67.5

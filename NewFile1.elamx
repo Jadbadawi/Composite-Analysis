@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<elamx version="1">
+    <laminates>
+        <laminate invert_z="false" name="New Laminate" offset="0.0" symmetric="true" uuid="f3dde296-a7aa-4f73-990e-59587a09f87a" with_middle_layer="false">
+            <layer name="New Layer" uuid="95bd0939-b9f4-49f2-8de6-5626c27a1d08">
+                <thickness>0.125</thickness>
+                <angle>67.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="91a5de8c-97e5-4a12-a0b6-3d149f8ffa0d">
+                <thickness>0.125</thickness>
+                <angle>22.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="546622ad-ac87-40dd-b431-aefff8832530">
+                <thickness>0.125</thickness>
+                <angle>-22.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="e3095f51-4aa8-4fb3-99c8-25feb9c93c3c">
+                <thickness>0.125</thickness>
+                <angle>-67.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="ba63a4f5-b9be-41f3-9a8d-d879f621cfac">
+                <thickness>0.125</thickness>
+                <angle>67.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="9dd333ae-1f75-4fae-bb5c-398c9834d3f4">
+                <thickness>0.125</thickness>
+                <angle>22.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="9be76e3b-5f29-4523-a8a6-81c85af16ec5">
+                <thickness>0.125</thickness>
+                <angle>-22.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="d707cc67-9976-4365-882e-e2fc79ad1b17">
+                <thickness>0.125</thickness>
+                <angle>-67.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="926f2901-0bce-475f-9350-98992184d129">
+                <thickness>0.125</thickness>
+                <angle>67.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="b664110b-fa63-4046-8699-f19419b8248e">
+                <thickness>0.125</thickness>
+                <angle>22.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="d822d7fa-9027-4789-ad7c-e57a700aeb5e">
+                <thickness>0.125</thickness>
+                <angle>-22.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="564723fd-2cb9-4823-bef6-25173bac041f">
+                <thickness>0.125</thickness>
+                <angle>-67.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="347157a1-e0ef-46f6-be91-5b74154a28c4">
+                <thickness>0.125</thickness>
+                <angle>67.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="9a5cf056-130b-47ed-b016-796440c2201d">
+                <thickness>0.125</thickness>
+                <angle>22.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="0208d5d7-e7b4-477f-bbd5-00b9b49507fa">
+                <thickness>0.125</thickness>
+                <angle>-22.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+            <layer name="New Layer" uuid="266a02e7-a313-43fc-8c65-fd805f373e8b">
+                <thickness>0.125</thickness>
+                <angle>-67.5</angle>
+                <material>b95f5558-c038-4296-b2b9-570f86495565</material>
+                <criterion>de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu</criterion>
+            </layer>
+        </laminate>
+    </laminates>
+    <materials>
+        <material class="de.elamx.laminate.DefaultMaterial" name="New Material" uuid="b95f5558-c038-4296-b2b9-570f86495565">
+            <Epar>141000.0</Epar>
+            <Enor>9340.0</Enor>
+            <nue12>0.35</nue12>
+            <G>4500.0</G>
+            <G13>0.0</G13>
+            <G23>0.0</G23>
+            <rho>1.7E-9</rho>
+            <alphaTPar>1.0E-6</alphaTPar>
+            <alphaTNor>3.5E-5</alphaTNor>
+            <betaPar>0.01</betaPar>
+            <betaNor>0.38</betaNor>
+            <RParTen>1500.0</RParTen>
+            <RParCom>1000.0</RParCom>
+            <RNorTen>180.0</RNorTen>
+            <RNorCom>240.0</RNorCom>
+            <RShear>150.0</RShear>
+            <de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin.alp>1.0</de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin.alp>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho.g1c>0.28</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho.g1c>
+            <de.elamx.laminate.failure.Puck.lambda_min>0.5</de.elamx.laminate.failure.Puck.lambda_min>
+            <de.elamx.laminate.addFailureCriteria.TsaiWu.f12star>-0.5</de.elamx.laminate.addFailureCriteria.TsaiWu.f12star>
+            <de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.alp0>53.0</de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.alp0>
+            <de.elamx.laminate.failure.Puck.pspd>0.3</de.elamx.laminate.failure.Puck.pspd>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNAChangChang.beta>0.0</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNAChangChang.beta>
+            <de.elamx.laminate.addFailureCriteria.ZTL.f12star>-0.5</de.elamx.laminate.addFailureCriteria.ZTL.f12star>
+            <de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.g1c>0.28</de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.g1c>
+            <de.elamx.laminate.addFailureCriteria.Rotem.rmt>50.0</de.elamx.laminate.addFailureCriteria.Rotem.rmt>
+            <de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu.f12star>-0.5</de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu.f12star>
+            <de.elamx.laminate.addFailureCriteria.MaxStrain.eps_x>0.003</de.elamx.laminate.addFailureCriteria.MaxStrain.eps_x>
+            <de.elamx.laminate.addFailureCriteria.MaxStrain.eps_y>0.003</de.elamx.laminate.addFailureCriteria.MaxStrain.eps_y>
+            <de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu.f12star>-0.5</de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu.f12star>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNATsaiWu.beta>0.0</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNATsaiWu.beta>
+            <de.elamx.laminate.addFailureCriteria.Rotem.rmc>50.0</de.elamx.laminate.addFailureCriteria.Rotem.rmc>
+            <de.elamx.laminate.addFailureCriteria.MaxStrain.gamma_xy>0.006</de.elamx.laminate.addFailureCriteria.MaxStrain.gamma_xy>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho.g2c>0.79</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho.g2c>
+            <de.elamx.laminate.addFailureCriteria.FMC.muesp>0.15</de.elamx.laminate.addFailureCriteria.FMC.muesp>
+            <de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu.sigbiax>0.0</de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu.sigbiax>
+            <de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.g2c>0.79</de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.g2c>
+            <de.elamx.laminate.addFailureCriteria.MaxStrain.global_lokal>0.3</de.elamx.laminate.addFailureCriteria.MaxStrain.global_lokal>
+            <de.elamx.laminate.failure.Puck.pspz>0.35</de.elamx.laminate.failure.Puck.pspz>
+            <de.elamx.laminate.addFailureCriteria.Rotem.em>4500.0</de.elamx.laminate.addFailureCriteria.Rotem.em>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerPinho.alp0>53.0</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerPinho.alp0>
+            <de.elamx.laminate.addFailureCriteria.FMC.m>3.1</de.elamx.laminate.addFailureCriteria.FMC.m>
+            <de.elamx.laminate.failure.Puck.a0>0.5</de.elamx.laminate.failure.Puck.a0>
+            <de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin.R23>150.0</de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin.R23>
+            <de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu.sigbiax>0.0</de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu.sigbiax>
+        </material>
+        <material class="de.elamx.laminate.DefaultMaterial" name="New Material" uuid="a61c487d-5e09-437a-ab83-fdb36e6450db">
+            <Epar>141000.0</Epar>
+            <Enor>9340.0</Enor>
+            <nue12>0.35</nue12>
+            <G>4500.0</G>
+            <G13>0.0</G13>
+            <G23>0.0</G23>
+            <rho>1.7E-9</rho>
+            <alphaTPar>1.0E-6</alphaTPar>
+            <alphaTNor>3.5E-5</alphaTNor>
+            <betaPar>0.01</betaPar>
+            <betaNor>0.38</betaNor>
+            <RParTen>1500.0</RParTen>
+            <RParCom>1000.0</RParCom>
+            <RNorTen>180.0</RNorTen>
+            <RNorCom>240.0</RNorCom>
+            <RShear>150.0</RShear>
+            <de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin.alp>1.0</de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin.alp>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho.g1c>0.28</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho.g1c>
+            <de.elamx.laminate.failure.Puck.lambda_min>0.5</de.elamx.laminate.failure.Puck.lambda_min>
+            <de.elamx.laminate.addFailureCriteria.TsaiWu.f12star>-0.5</de.elamx.laminate.addFailureCriteria.TsaiWu.f12star>
+            <de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.alp0>53.0</de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.alp0>
+            <de.elamx.laminate.failure.Puck.pspd>0.3</de.elamx.laminate.failure.Puck.pspd>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNAChangChang.beta>0.0</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNAChangChang.beta>
+            <de.elamx.laminate.addFailureCriteria.ZTL.f12star>-0.5</de.elamx.laminate.addFailureCriteria.ZTL.f12star>
+            <de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.g1c>0.28</de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.g1c>
+            <de.elamx.laminate.addFailureCriteria.Rotem.rmt>50.0</de.elamx.laminate.addFailureCriteria.Rotem.rmt>
+            <de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu.f12star>-0.5</de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu.f12star>
+            <de.elamx.laminate.addFailureCriteria.MaxStrain.eps_x>0.003</de.elamx.laminate.addFailureCriteria.MaxStrain.eps_x>
+            <de.elamx.laminate.addFailureCriteria.MaxStrain.eps_y>0.003</de.elamx.laminate.addFailureCriteria.MaxStrain.eps_y>
+            <de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu.f12star>-0.5</de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu.f12star>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNATsaiWu.beta>0.0</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNATsaiWu.beta>
+            <de.elamx.laminate.addFailureCriteria.Rotem.rmc>50.0</de.elamx.laminate.addFailureCriteria.Rotem.rmc>
+            <de.elamx.laminate.addFailureCriteria.MaxStrain.gamma_xy>0.006</de.elamx.laminate.addFailureCriteria.MaxStrain.gamma_xy>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho.g2c>0.79</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerCamanho.g2c>
+            <de.elamx.laminate.addFailureCriteria.FMC.muesp>0.15</de.elamx.laminate.addFailureCriteria.FMC.muesp>
+            <de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu.sigbiax>0.0</de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskTsaiWu.sigbiax>
+            <de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.g2c>0.79</de.elamx.laminate.addFailureCriteriaAnsys.AnsysLaRC03.g2c>
+            <de.elamx.laminate.addFailureCriteria.MaxStrain.global_lokal>0.3</de.elamx.laminate.addFailureCriteria.MaxStrain.global_lokal>
+            <de.elamx.laminate.failure.Puck.pspz>0.35</de.elamx.laminate.failure.Puck.pspz>
+            <de.elamx.laminate.addFailureCriteria.Rotem.em>4500.0</de.elamx.laminate.addFailureCriteria.Rotem.em>
+            <de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerPinho.alp0>53.0</de.elamx.laminate.addFailureCriteriaLSDYNA.LSDYNADaimlerPinho.alp0>
+            <de.elamx.laminate.addFailureCriteria.FMC.m>3.1</de.elamx.laminate.addFailureCriteria.FMC.m>
+            <de.elamx.laminate.failure.Puck.a0>0.5</de.elamx.laminate.failure.Puck.a0>
+            <de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin.R23>150.0</de.elamx.laminate.addFailureCriteriaAutodesk.AutodeskHashin.R23>
+            <de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu.sigbiax>0.0</de.elamx.laminate.addFailureCriteriaAbaqus.AbaqusTsaiWu.sigbiax>
+        </material>
+    </materials>
+    <fibres/>
+    <matrices/>
+    <optimizations/>
+</elamx>

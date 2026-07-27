@@ -1,0 +1,53 @@
+# ---- Literature / reference PDFs (not project output, ~70 MB) ----
+*.pdf
+# Keep your own generated report figures and posters:
+!Final poster.pdf
+!jad final poster.pdf
+!jad poster.pdf
+!Abaqus/Mean_*.pdf
+!Abaqus/Peak_*.pdf
+!Abaqus/S*_all_*.pdf
+!sem.pdf
+!Pics of manufactring/jad2.pdf
+!data analysis/jad/QI_vs_DD_Mean_Stress_Strain_Poster.pdf
+
+# ---- Abaqus binary / solver output ----
+*.odb
+*.odb_f
+*.cae
+*.jnl
+*.prt
+*.sim
+*.simlog
+*.stt
+*.mdl
+*.msg
+*.dat
+*.com
+*.ipm
+*.log
+*.sta
+*.res
+*.abq
+*.pac
+*.sel
+*.lck
+*.[0-9][0-9][0-9]
+*.simdir/
+othertry/
+
+# ---- Raw microscopy / large scans ----
+*.tif
+*.tiff
+
+# ---- MATLAB ----
+*.asv
+*.m~
+slprj/
+
+# ---- Office / OS temp files ----
+~$*
+.~lock.*
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,25 @@
+Variable,Group1,Group2,pAdjusted_Holm,Significant_Holm
+Elastic Modulus (GPa),dis DD,dis QI,0.264912679015173,0
+Elastic Modulus (GPa),dis DD,Blo DD,0.428653813551554,0
+Elastic Modulus (GPa),dis DD,Blo QI,0.615792481635062,0
+Elastic Modulus (GPa),dis QI,Blo DD,1,0
+Elastic Modulus (GPa),dis QI,Blo QI,1,0
+Elastic Modulus (GPa),Blo DD,Blo QI,1,0
+Failure Force (N),dis QI,Blo DD,0.0046522384514908,1
+Failure Force (N),dis DD,dis QI,0.0570624099542913,0
+Failure Force (N),dis DD,Blo DD,0.233613272152595,0
+Failure Force (N),dis QI,Blo QI,0.365444872045831,0
+Failure Force (N),Blo DD,Blo QI,0.365444872045831,0
+Failure Force (N),dis DD,Blo QI,0.758455041609312,0
+Failure Strain (%),dis DD,Blo DD,0.0228982840064254,1
+Failure Strain (%),dis QI,Blo DD,0.0538764174773957,0
+Failure Strain (%),Blo DD,Blo QI,0.249759951769047,0
+Failure Strain (%),dis DD,dis QI,0.614358085246727,0
+Failure Strain (%),dis DD,Blo QI,0.614358085246727,0
+Failure Strain (%),dis QI,Blo QI,0.614358085246727,0
+Max Stress (MPa),dis QI,Blo DD,0.00465223845149076,1
+Max Stress (MPa),dis DD,dis QI,0.0570624099542903,0
+Max Stress (MPa),dis DD,Blo DD,0.233613272152599,0
+Max Stress (MPa),dis QI,Blo QI,0.36544487204583,0
+Max Stress (MPa),Blo DD,Blo QI,0.36544487204583,0
+Max Stress (MPa),dis DD,Blo QI,0.758455041609308,0
