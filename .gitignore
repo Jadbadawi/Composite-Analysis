@@ -1,6 +1,7 @@
 # ---- Literature / reference PDFs (not project output, ~70 MB) ----
 *.pdf
 # Keep your own generated report figures and posters:
+!Jad_Final_Report.pdf
 !Final poster.pdf
 !jad final poster.pdf
 !jad poster.pdf
