@@ -31,8 +31,13 @@ is a stacking effect rather than a stiffness effect.*
 |---|---|
 | QI dispersed | `[45/0/-45/90]4s` |
 | DD dispersed | `[67.5/22.5/-22.5/-67.5]4s` |
-| QI blocked | blocked equivalent |
-| DD blocked | blocked equivalent |
+| QI blocked | `[45×4/0×4/-45×4/90×4]s` |
+| DD blocked | `[67.5×4/22.5×4/-22.5×4/-67.5×4]s` |
+
+Each is 32 plies at 0.03 mm, so a 0.96 mm laminate. The blocked stacks contain the same
+proportion of each orientation as their dispersed counterparts, so their **A** matrices are
+identical — asserted in `tests/test_clt.py`. That is what makes any strength difference
+attributable to stacking rather than to stiffness.
 
 Four lines of evidence were combined:
 
@@ -182,38 +187,92 @@ ply to fail first, the DD architecture loses the mechanism that normally penalis
 ## Repository layout
 
 ```
-CLA.m                                  Main CLT stress calculator + failure criteria (1030 lines)
-firsttry.m                             Early CLT implementation
-ttest.m                                Welch t-tests on laminate families
-FelipeMartinez_ABDmatrix_Calculation.m Reference ABD matrix implementation
+run_analysis.py          Reproducible entry point — see below
+requirements.txt         Python dependencies
 
-figures/                               Figures used in this README
+src/
+  matlab/                MATLAB analysis, as used for the reported results
+    clt_hashin_obrien.m      CLT + Hashin FPF + O'Brien G  ◄ the main calculator
+    free_edge_signed_stress.m    Signed free-edge stress profiles
+    interlaminar_stress_plots.m  S13/S23/S33 peak and mean comparisons
+    welch_holm_significance_tests.m  Computes the Welch + Holm statistics
+    welch_holm_pvalue_heatmaps.m     Plots them as heatmaps
+    clt_vs_experiment_peak_stress.m  CLT prediction against measurement
+    tensile_curve_batch_reader.m     Per-specimen curve reader and exporter
+    mean_stress_strain_qi_vs_dd.m    Mean stress–strain comparison figure
+    peak_analogue_analysis.m         Peak load extraction
+    repo_root.m                      Path helper, so scripts run from anywhere
+    third-party/                     Not my code — see its README
+  python/
+    clt.py                   CLT, Hashin and O'Brien in Python
+    stats_tests.py           Welch t-tests with Holm correction
+    extract_odb_interlaminar.ipynb   Abaqus ODB extraction
 
-data analysis/
-  freeedge.m                           Free-edge interlaminar stress post-processing
-  peakstressfromcltandexperiment.m     CLT vs experiment peak-stress comparison
-  stat.m                               Welch + Holm-corrected significance testing
-  jad/, jason/                         Raw tensile test data and per-specimen plots
-  CLT_Hashin_OBrien_Results_*.xlsx     Timestamped solver output
-  *_heatmap.png                        Holm / raw p-value comparison heatmaps
+tests/                   Automated checks on the above (65 tests)
 
-Abaqus/
-  plottingoutofplane.m                 FE out-of-plane stress plotting
-  pythin.ipynb                         ODB data extraction
-  outofplanedata*.xlsx                 Extracted S13/S23/S33 fields
-  Mean_S*.pdf, Peak_S*.pdf             Interlaminar stress comparison figures
+data/                    All datasets, with provenance — see data/README.md
+  tensile-tests/           Raw per-coupon Instron + video-gauge exports
+  abaqus-extracted/        Free-edge stress fields read from the ODB
+  sem-metadata/            SEM acquisition settings
+  sample/                  Small synthetic set for the reproducible path
 
-Pics of manufactring/                  Layup, debulking and bagging process photos
-Jad_Final_Report.pdf                   Final report
-Final poster.pdf                       Project poster
+models/
+  abaqus/                  eLamX-exported shell section deck
+  elamx/                   eLamX laminate model
+
+results/
+  figures/                 Generated figures, grouped by what they show
+  tables/                  Reported tables, incl. the final CLT run
+
+figures/                 The curated figures used in this README
+manufacturing/images/    Layup, bagging, cure and defect photography
+docs/                    final-report.pdf, poster.pdf, references/
+archive/                 Superseded scripts, drafts and earlier solver runs
 ```
 
-## Requirements
+## Reproducing the analysis
 
-- **MATLAB** (no toolboxes beyond base required for `CLA.m`; `stat.m` uses Statistics and
-  Machine Learning Toolbox)
-- **Abaqus/CAE** for the FE model (solver output is not tracked — see below)
-- **Python + Jupyter** for `Abaqus/pythin.ipynb`
+The reported numbers were produced by the **MATLAB** in `src/matlab/`. Because that needs
+a licence, the central calculation — ABD matrices, Hashin first-ply-failure, O'Brien
+energy release rate and the Holm-corrected statistics — is also implemented in Python and
+is runnable with no licensed software:
+
+```bash
+python -m pip install -r requirements.txt
+python run_analysis.py
+```
+
+That loads the included sample data, builds the ABD matrices for all four architectures,
+runs the failure criteria and the O'Brien calculation, performs the pairwise
+Welch + Holm comparison, and writes figures to `results/reproduced/`.
+
+> The sample dataset in `data/sample/` is **synthetic** and clearly labelled as such. It
+> exists so the pipeline runs deterministically and the tests can assert exact numbers.
+> Statistics printed by `run_analysis.py` are *not* the reported experimental results —
+> those are in `results/tables/` and in the [final report](docs/final-report.pdf).
+
+### Tests
+
+```bash
+python -m pytest
+```
+
+The suite checks the properties the analysis depends on, rather than just that the code
+runs — that a symmetric laminate really does give a zero **B** matrix, that **A** is
+genuinely unchanged by blocking (the stiffness-matching premise the whole comparison
+rests on), that a unidirectional laminate recovers `E1` and `E2` exactly, that Hashin
+returns unity at each allowable, and that the Holm implementation matches hand-computed
+adjusted p-values.
+
+### Requirements
+
+| For | Needs |
+|---|---|
+| `run_analysis.py`, `tests/` | Python 3.9+, `numpy`, `scipy`, `matplotlib`, `pytest` |
+| `src/matlab/clt_hashin_obrien.m` | MATLAB, base only |
+| `src/matlab/welch_holm_significance_tests.m` | MATLAB + Statistics and Machine Learning Toolbox |
+| `src/python/extract_odb_interlaminar.ipynb` | Python + Jupyter, run against an Abaqus ODB |
+| The FE model | Abaqus/CAE (solver output not tracked) |
 
 ## Notes on tracked content
 
@@ -222,7 +281,24 @@ microscopy scans are excluded via `.gitignore` to keep the repository a reasonab
 Source code, experimental data, generated figures and the final report are tracked.
 
 Figures in `figures/` are either existing repository plots or panels cropped from
-`Jad_Final_Report.pdf`.
+[`docs/final-report.pdf`](docs/final-report.pdf).
 
-Blocked-laminate experimental data was generated by **Jason Wong** and is included here
-for comparative analysis only.
+**Compression allowables were never measured** for this material. `Xc` and `Yc` in the
+CLT configuration are rough placeholders, and any result depending on a compressive
+failure mode inherits that uncertainty. Under the unnotched tension studied here the
+compressive modes are not critical, but the placeholder values should not be reused.
+
+Blocked-laminate experimental data was generated by **Jason Wong**. The derived tables
+are included here for comparative analysis and remain credited to him; his raw
+per-specimen measurements are **not** published, so blocked-laminate results can be
+inspected but not recomputed from this repository alone.
+
+## Licence
+
+Code is MIT; data, figures and written analysis are CC BY-NC 4.0. Third-party material —
+one reference MATLAB script, the bibliography, and Jason Wong's data — is excluded from
+both. See [LICENSE](LICENSE) for the exact split, and [CITATION.cff](CITATION.cff) to cite
+the work.
+
+This was an assessed undergraduate project (AENG30017, University of Bristol) and is
+published for portfolio purposes. Please do not submit any part of it as your own work.

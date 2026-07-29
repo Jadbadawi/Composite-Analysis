@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: >-
+  Unnotched tensile behaviour of thin-ply quasi-isotropic and Double-Double
+  laminates: free-edge stresses, ply blocking and failure mechanisms
+message: If you refer to this work, please cite it using these metadata.
+type: dataset
+authors:
+  - given-names: Jad
+    family-names: El Badaoui
+    affiliation: University of Bristol
+abstract: >-
+  Experimental and numerical study of the unnotched tensile behaviour of thin-ply,
+  stiffness-equivalent quasi-isotropic (QI) and Double-Double (DD) laminates.
+  Four 32-ply architectures were manufactured from TC33/K51 spread-tow thin-ply
+  prepreg and tested in unnotched tension with video-gauge strain measurement.
+  Classical Laminate Theory with Hashin first-ply-failure, a ply-by-ply 3D Abaqus
+  free-edge model, O'Brien energy release rates and SEM fractography were combined
+  to ask whether the documented DD tensile penalty is intrinsic to the architecture
+  or a consequence of matrix- and interface-dominated damage mechanisms that thin
+  plies suppress. All four laminates failed at similar global strains and stresses,
+  and free-edge delamination was not found to be the controlling mechanism.
+keywords:
+  - composite materials
+  - thin ply
+  - Double-Double laminate
+  - quasi-isotropic laminate
+  - free-edge stresses
+  - interlaminar stresses
+  - delamination
+  - classical laminate theory
+  - Hashin failure criteria
+  - finite element analysis
+  - aerospace structures
+license: CC-BY-NC-4.0
+repository-code: https://github.com/Jadbadawi/thin-ply-composite-analysis
+date-released: "2026-07-29"

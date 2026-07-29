@@ -1,0 +1,26 @@
+# SYNTHETIC DATA -- NOT EXPERIMENTAL RESULTS. DO NOT CITE.
+# Fixed, hand-written values used only to exercise run_analysis.py and the test
+# suite without depending on the full experimental set. The spread is loosely
+# similar to the real campaign so plots look sensible, but no value here was
+# measured. Real per-specimen data is in data/tensile-tests/.
+laminate,specimen,failure_stress_MPa,failure_strain_pct
+QI dispersed,1,492.0,1.410
+QI dispersed,2,498.0,1.425
+QI dispersed,3,487.0,1.402
+QI dispersed,4,505.0,1.441
+QI dispersed,5,495.0,1.418
+DD dispersed,1,522.0,1.433
+DD dispersed,2,523.0,1.436
+DD dispersed,3,500.0,1.395
+DD dispersed,4,530.0,1.451
+DD dispersed,5,529.0,1.448
+QI blocked,1,510.0,1.470
+QI blocked,2,516.0,1.482
+QI blocked,3,503.0,1.455
+QI blocked,4,521.0,1.494
+QI blocked,5,508.0,1.466
+DD blocked,1,536.0,1.548
+DD blocked,2,540.0,1.559
+DD blocked,3,528.0,1.531
+DD blocked,4,545.0,1.570
+DD blocked,5,533.0,1.542

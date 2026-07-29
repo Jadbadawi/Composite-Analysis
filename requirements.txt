@@ -1,0 +1,16 @@
+# Python dependencies for the reproducible analysis path (run_analysis.py, tests).
+#
+#   python -m pip install -r requirements.txt
+#   python run_analysis.py
+#   python -m pytest
+#
+# The MATLAB in src/matlab/ and the Abaqus model in models/ are separate and are not
+# covered by this file -- see README.md.
+
+numpy>=1.23
+scipy>=1.9          # Welch t-distribution tail probabilities
+matplotlib>=3.6     # figure regeneration
+pytest>=7.0
+
+# Reading the .xlsx result tables, if you want to load them from Python.
+openpyxl>=3.1
