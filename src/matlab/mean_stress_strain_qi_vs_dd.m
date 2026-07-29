@@ -1,8 +1,8 @@
 clear; clc; close all;
 
 %% ---------------- SETTINGS ----------------
-file_qi = 'Mean_Stress_Curve_Data d qi.xlsx';
-file_dd = 'Mean_Stress_Curve_Data d dd.xlsx';
+file_qi = 'mean_stress_curve_dispersed_qi.xlsx';
+file_dd = 'mean_stress_curve_dispersed_dd.xlsx';
 
 label_qi = 'QI mean';
 label_dd = 'DD mean';
@@ -11,14 +11,17 @@ output_png = 'QI_vs_DD_Mean_Stress_Strain_Poster.png';
 output_pdf = 'QI_vs_DD_Mean_Stress_Strain_Poster.pdf';
 output_fig = 'QI_vs_DD_Mean_Stress_Strain_Poster.fig';
 
-%% ---------------- CURRENT FOLDER ----------------
-scriptFolder = fileparts(mfilename('fullpath'));
-if isempty(scriptFolder)
-    scriptFolder = pwd;
+%% ---------------- PATHS ----------------
+% Inputs come from data/tensile-tests/, figures are written to
+% results/figures/tensile/, both resolved from the repository root.
+dataFolder   = fullfile(repo_root(), 'data', 'tensile-tests');
+outputFolder = fullfile(repo_root(), 'results', 'figures', 'tensile');
+if ~isfolder(outputFolder)
+    mkdir(outputFolder);
 end
 
-path_qi = fullfile(scriptFolder, file_qi);
-path_dd = fullfile(scriptFolder, file_dd);
+path_qi = fullfile(dataFolder, file_qi);
+path_dd = fullfile(dataFolder, file_dd);
 
 if ~isfile(path_qi)
     error('Could not find file: %s', path_qi);
@@ -193,16 +196,16 @@ hold(ax,'off');
 drawnow;
 
 %% ---------------- SAVE ----------------
-savefig(fig, fullfile(scriptFolder, output_fig));
+savefig(fig, fullfile(outputFolder, output_fig));
 
-exportgraphics(fig, fullfile(scriptFolder, output_png), ...
+exportgraphics(fig, fullfile(outputFolder, output_png), ...
     'Resolution', 600, ...
     'BackgroundColor', 'white');
 
-exportgraphics(fig, fullfile(scriptFolder, output_pdf), ...
+exportgraphics(fig, fullfile(outputFolder, output_pdf), ...
     'ContentType', 'vector', ...
     'BackgroundColor', 'white');
 
-fprintf('\nFigure saved as:\n%s\n', fullfile(scriptFolder, output_png));
-fprintf('PDF saved as:\n%s\n', fullfile(scriptFolder, output_pdf));
-fprintf('MATLAB figure saved as:\n%s\n', fullfile(scriptFolder, output_fig));
+fprintf('\nFigure saved as:\n%s\n', fullfile(outputFolder, output_png));
+fprintf('PDF saved as:\n%s\n', fullfile(outputFolder, output_pdf));
+fprintf('MATLAB figure saved as:\n%s\n', fullfile(outputFolder, output_fig));

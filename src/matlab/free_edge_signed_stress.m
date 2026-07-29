@@ -1,12 +1,14 @@
-% plottingoutofplane_Book1_signedplots.m
-% Uses Book1.xlsx
-% Uses the corrected manual x-points from your latest extraction
-% Plots SIGNED stresses (no abs)
-% Prints trapezoidal integration of signed S33 across width
+% free_edge_signed_stress.m
+% Free-edge interlaminar stresses across the coupon width, plotted SIGNED (no abs),
+% with trapezoidal integration of signed S33 printed to the console.
+%
+% Input:  data/abaqus-extracted/free_edge_path_stresses.xlsx
+% Note:   the x sampling positions below are hard-coded to match that extraction.
+%         If the path is re-extracted in Abaqus, xpts must be updated to match.
 
 clear; clc; close all;
 
-file = 'Book1.xlsx';
+file = fullfile(repo_root(), 'data', 'abaqus-extracted', 'free_edge_path_stresses.xlsx');
 sheetName = 'Sheet1';
 FS = 12;
 

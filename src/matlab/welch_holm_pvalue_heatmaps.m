@@ -1,7 +1,7 @@
 clear; clc; close all;
 
 % File and sheet
-fileName  = 'Welch_Holm_Tests_All_Groups.xlsx';
+fileName  = fullfile(repo_root(), 'results', 'tables', 'Welch_Holm_Tests_All_Groups.xlsx');
 sheetName = 'WelchHolm_AllData';
 
 % Read table

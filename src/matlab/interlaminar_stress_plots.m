@@ -7,7 +7,9 @@ function plottingoutofplane
 
 clear; clc;
 
-file = 'outofplanedata2.xlsx';   % <-- change if needed
+% outofplanedata2.xlsx is the later revision of the extraction; outofplanedata.xlsx
+% is the earlier one and is kept alongside it.
+file = fullfile(repo_root(), 'data', 'abaqus-extracted', 'outofplanedata2.xlsx');
 T = readtable(file,'VariableNamingRule','preserve');
 
 excludeEdges = true;   % exclude min/max x points when computing peak/mean

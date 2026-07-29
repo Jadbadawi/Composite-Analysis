@@ -459,7 +459,15 @@ disp(Results4_E1);
 %% =========================
 % EXPORT RESULTS TO EXCEL
 % =========================
-exportFile = sprintf('CLT_Hashin_OBrien_Results_%s.xlsx', datestr(now,'yyyymmdd_HHMMSS'));
+% Timestamped so repeat runs do not overwrite each other. Earlier runs from the
+% project are kept in archive/solver-output/; the reported run is promoted to
+% results/tables/clt_hashin_obrien_results.xlsx.
+exportDir = fullfile(repo_root(), 'results', 'tables');
+if ~isfolder(exportDir)
+    mkdir(exportDir);
+end
+exportFile = fullfile(exportDir, ...
+    sprintf('CLT_Hashin_OBrien_Results_%s.xlsx', datestr(now,'yyyymmdd_HHMMSS')));
 
 % -------------------------
 % Selected case summary

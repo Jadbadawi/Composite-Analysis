@@ -15,7 +15,10 @@
 clear; clc; close all;
 
 %% ---------------- SETTINGS ----------------
-excludeFiles = {'1.csv'};
+% The first QI coupon is excluded from the reported analysis. The file is retained
+% as data/tensile-tests/dispersed-qi/specimen-01-excluded.csv so the exclusion is
+% visible in the directory listing rather than only here.
+excludeFiles = {'specimen-01-excluded.csv'};
 
 % Geometry for stress calculation
 specimenWidth_mm     = 16.2;   % <-- change if needed
