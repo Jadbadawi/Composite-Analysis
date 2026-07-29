@@ -46,6 +46,18 @@ othertry/
 *.m~
 slprj/
 
+# ---- Not for publication ----
+# Personal paperwork and unsubmitted planning drafts.
+Risk_Assessment_*.docx
+Research project final idea.docx
+More detailed final year project ideas.docx
+# University-issued report template, not this project's work.
+Report Structure-Guidelines-Template.docx
+# Raw per-specimen tensile data for the BLOCKED laminates belongs to Jason Wong
+# and is not published here. The derived tables it produced are in results/tables/
+# and remain credited to him. See data/README.md.
+data analysis/jason/**/No.*.csv
+
 # ---- Office / OS temp files ----
 ~$*
 .~lock.*
